@@ -2,22 +2,6 @@
 
 An AI-powered color recognition tool that helps children who are color-blind identify the colors of Clics building blocks.
 
-## Live Demo
-
-### Full project demonstration
-
-This video demonstrates the complete Clics Color Assistant in use, including the physical scanning setup, the camera and the website working together.
-<video width="500" controls muted>
-  <source src="./images%20readme/full-demo.mp4" type="video/mp4">
-</video>
-
-
-### Website – Mobile Demonstration
-
-The Clics Color Assistant website can also be used on a smartphone. The following screen recording demonstrates the website on a mobile device, showing its layout and how users can interact with the colour recognition interface.
-
-https://github.com/user-attachments/assets/4fd0e3ba-9a9d-43de-b85a-f12a93cf5b87
-
 ---
 
 ## 1. The Challenge
@@ -367,3 +351,17 @@ The Clics Color Assistant combines a physical design solution with machine learn
 By creating a controlled scanning environment and training the model with several different examples of each color, I was able to develop a reliable color recognition system.
 
 The project demonstrates how machine learning can be combined with thoughtful product design to address a practical accessibility challenge.
+
+## 12 Live Demo
+
+### Full project demonstration
+
+This video demonstrates the complete Clics Color Assistant in use, including the physical scanning setup, the camera and the website working together.
+
+https://github.com/user-attachments/assets/320caba6-0c66-47c7-a545-ea1cfd780bb0
+
+### Website – Mobile Demonstration
+
+The Clics Color Assistant website can also be used on a smartphone. The following screen recording demonstrates the website on a mobile device, showing its layout and how users can interact with the colour recognition interface.
+
+https://github.com/user-attachments/assets/4fd0e3ba-9a9d-43de-b85a-f12a93cf5b87
