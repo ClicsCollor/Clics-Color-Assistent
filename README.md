@@ -7,8 +7,9 @@ An AI-powered color recognition tool that helps children who are color-blind ide
 ### Full project demonstration
 
 This video demonstrates the complete Clics Color Assistant in use, including the physical scanning setup, the camera and the website working together.
-
-https://github.com/user-attachments/assets/437c27c4-fad9-4301-8bb6-03121f52904d
+<video width="500" controls muted>
+  <source src="./images%20readme/full-demo.mp4" type="video/mp4">
+</video>
 
 
 ### Website – Mobile Demonstration
